@@ -1,0 +1,17 @@
+{
+  "name": "Selah — a quieter daily rhythm",
+  "short_name": "Selah",
+  "description": "Make room for Bible reading and prayer, every day.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f7f2",
+  "theme_color": "#f7f7f2",
+  "icons": [
+    {
+      "src": "/selah-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
