@@ -1,0 +1,6 @@
+# The app lives in the bibleapp/ subdirectory, so build from there.
+[build]
+  base = "bibleapp"
+  # Install dependencies (including devDependencies like Vite) before building.
+  command = "npm install --include=dev && npm run build"
+  publish = "dist"
